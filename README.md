@@ -1,11 +1,7 @@
 # AI-Assignments
 Opgaver der hører til kurset AI-assisteret udvikling
 
-## api-track
-TODO: lidt beskrivelse af opgaven
-
-## data-track
-TODO: lidt beskrivelse af opgaven
+## Se opgaver i issues: https://github.com/Energinet-Digital-Acceleration/AI-Assignments/issues
 
 ## links vist på kurset
 - [Awesome Copilot](https://github.com/github/awesome-copilot), her kan du finde inspiration til custom modes, prompting og custom instructions.
